@@ -1,0 +1,35 @@
+h1{ color: black;
+
+}
+
+
+p{
+  color: black;
+}
+body{
+  background-color: greenyellow;
+}
+
+.navbar{
+  color: black;
+  background-color: #53f441;
+
+}
+.logo{
+    height: 60px;           /* Hauteur du logo */
+  width: auto;            /* Largeur proportionnelle */
+  border-radius: 10px;    /* Coins arrondis */
+  border: 2px solid #fff; /* Contour blanc */
+  transition: transform 0.3s; /* Animation lors du survol */
+}
+
+
+
+
+
+.hero {
+  background-color: 
+  height: 300px;
+  display: flex;
+  align-items: center;
+}
